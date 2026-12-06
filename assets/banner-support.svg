@@ -1,0 +1,75 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1820" height="800" viewBox="0 0 1820 800" role="img" aria-labelledby="title desc">
+  <title id="title">PrinceJi.com</title>
+  <desc id="desc">Full-Stack, SaaS, AI. Contact: support@princeji.com</desc>
+  <defs>
+    <linearGradient id="base" x1="0" y1="1" x2="1" y2="0">
+      <stop stop-color="#100522"/><stop offset=".48" stop-color="#05060d"/><stop offset="1" stop-color="#041723"/>
+    </linearGradient>
+    <radialGradient id="purple" cx="0" cy="1" r=".75"><stop stop-color="#a100ff" stop-opacity=".98"/><stop offset=".35" stop-color="#6514aa" stop-opacity=".37"/><stop offset="1" stop-color="#451482" stop-opacity="0"/></radialGradient>
+    <radialGradient id="cyan" cx="1" cy="0" r=".7"><stop stop-color="#00d8f5" stop-opacity=".94"/><stop offset=".30" stop-color="#05648a" stop-opacity=".46"/><stop offset="1" stop-color="#062537" stop-opacity="0"/></radialGradient>
+    <linearGradient id="purpleGrid"><stop stop-color="#ce42ff"/><stop offset="1" stop-color="#6826bb" stop-opacity="0"/></linearGradient>
+    <linearGradient id="blueGrid"><stop stop-color="#6529ed" stop-opacity="0"/><stop offset="1" stop-color="#00d9ff"/></linearGradient>
+    <linearGradient id="pill" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#bc58ff"/><stop offset="1" stop-color="#4d9fff"/></linearGradient>
+    <linearGradient id="leftRail" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#c75bff" stop-opacity="0"/><stop offset=".13" stop-color="#c75bff"/><stop offset=".9" stop-color="#aa41fa"/><stop offset="1" stop-color="#aa41fa" stop-opacity="0"/></linearGradient>
+    <linearGradient id="rightRail" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#00deff" stop-opacity="0"/><stop offset=".1" stop-color="#00deff"/><stop offset=".9" stop-color="#3d74ff"/><stop offset="1" stop-color="#3d74ff" stop-opacity="0"/></linearGradient>
+    <pattern id="grid" width="54" height="54" patternUnits="userSpaceOnUse" patternTransform="rotate(32)"><path d="M54 0H0V54" fill="none" stroke="#c354ff" stroke-width="1.5"/></pattern>
+    <pattern id="grid2" width="54" height="54" patternUnits="userSpaceOnUse" patternTransform="rotate(-31)"><path d="M54 0H0V54" fill="none" stroke="#00c6ff" stroke-width="1.5"/></pattern>
+    <radialGradient id="fadeLeft" cx="0" cy="0" r="1"><stop stop-color="white"/><stop offset=".55" stop-color="white" stop-opacity=".65"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <radialGradient id="fadeRight" cx="1" cy="1" r="1"><stop stop-color="white"/><stop offset=".6" stop-color="white" stop-opacity=".7"/><stop offset="1" stop-color="white" stop-opacity="0"/></radialGradient>
+    <mask id="leftMask"><rect width="720" height="470" fill="url(#fadeLeft)"/></mask>
+    <mask id="rightMask"><rect x="1100" y="330" width="720" height="470" fill="url(#fadeRight)"/></mask>
+  </defs>
+  <rect width="1820" height="800" fill="url(#base)"/>
+  <rect width="1820" height="800" fill="url(#purple)"/>
+  <rect width="1820" height="800" fill="url(#cyan)"/>
+  <rect width="720" height="470" fill="url(#grid)" mask="url(#leftMask)" opacity=".62"/>
+  <rect x="1100" y="330" width="720" height="470" fill="url(#grid2)" mask="url(#rightMask)" opacity=".62"/>
+  <g fill="none" stroke-width="1.6" opacity=".8">
+    <path d="M0 22 Q85 -30 220 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 45 Q98 -8 243 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 68 Q111 14 266 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 91 Q124 36 289 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 114 Q137 58 312 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 137 Q150 80 335 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 160 Q163 102 358 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 183 Q176 124 381 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 206 Q189 146 404 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 229 Q202 168 427 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 252 Q215 190 450 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 275 Q228 212 473 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 298 Q241 234 496 0" stroke="url(#purpleGrid)"/>
+    <path d="M0 321 Q254 256 519 0" stroke="url(#purpleGrid)"/>
+    <path d="M1820 778 Q1735 830 1600 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 755 Q1722 808 1577 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 732 Q1709 786 1554 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 709 Q1696 764 1531 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 686 Q1683 742 1508 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 663 Q1670 720 1485 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 640 Q1657 698 1462 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 617 Q1644 676 1439 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 594 Q1631 654 1416 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 571 Q1618 632 1393 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 548 Q1605 610 1370 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 525 Q1592 588 1347 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 502 Q1579 566 1324 800" stroke="url(#blueGrid)"/>
+    <path d="M1820 479 Q1566 544 1301 800" stroke="url(#blueGrid)"/>
+  </g>
+  <rect x="27" y="48" width="4" height="704" rx="2" fill="url(#leftRail)"/>
+  <rect x="1789" y="48" width="4" height="704" rx="2" fill="url(#rightRail)"/>
+  <g font-family="Arial, Helvetica, sans-serif" text-anchor="middle">
+    <text x="910" y="348" font-size="192" font-weight="800" letter-spacing="-5" fill="#fafaff">PrinceJi.com</text>
+    <g font-size="52" font-weight="700" fill="#f9f9ff">
+      <rect x="408" y="426" width="380" height="94" rx="47" fill="#0c071c" fill-opacity=".6" stroke="#b955f8" stroke-width="5"/>
+      <text x="598" y="490">Full-Stack</text>
+      <rect x="833" y="426" width="286" height="94" rx="47" fill="#070b1a" fill-opacity=".6" stroke="url(#pill)" stroke-width="5"/>
+      <text x="976" y="490">SaaS</text>
+      <rect x="1165" y="426" width="246" height="94" rx="47" fill="#051019" fill-opacity=".6" stroke="#00d9ee" stroke-width="5"/>
+      <text x="1288" y="490">AI</text>
+    </g>
+    <g fill="#f5f5fb" font-size="53" font-weight="600">
+      <rect x="522" y="593" width="74" height="52" rx="6" fill="none" stroke="#f5f5fb" stroke-width="5"/>
+      <path d="m525 599 34 23 34-23" fill="none" stroke="#f5f5fb" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+      <text x="950" y="636">support@princeji.com</text>
+    </g>
+  </g>
+</svg>
