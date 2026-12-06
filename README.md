@@ -2,13 +2,13 @@
 
 <!-- CUSTOM BANNER -->
 <a href="https://princeji.com">
-  <img src="./assets/banner.png?v=2" width="100%" alt="Prince Ji" />
+  <img src="./assets/banner-support.svg" width="100%" alt="PrinceJi.com — Full-Stack, SaaS, AI — support@princeji.com" />
 </a>
 
 <br/>
 
 <!-- SOCIAL BADGES -->
-<a href="mailto:hello@princeji.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
+<a href="mailto:support@princeji.com"><img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>&nbsp;
 <a href="https://www.linkedin.com/in/princeji"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>&nbsp;
 <a href="https://princeji.com"><img src="https://img.shields.io/badge/Portfolio-000?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>&nbsp;
 <img src="https://komarev.com/ghpvc/?username=princeji100&style=for-the-badge&color=blueviolet" alt="Profile views"/>
