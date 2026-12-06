@@ -64,7 +64,7 @@ const prince = {
 
 [![Git, GitHub, Linux](https://go-skill-icons.vercel.app/api/icons?i=git,github,linux&theme=dark&titles=true)](https://princeji.com)
 
-<sub>React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux</sub>
+React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux
 
 <!-- ═══════════════════════════════════════════════ -->
 
@@ -110,10 +110,10 @@ const prince = {
 </p>
 
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" />
+  <a href="https://github.com/princeji100#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" /></a>
 </p>
 
-[Open full-size activity graph](https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true)
+[View contribution activity on GitHub](https://github.com/princeji100#contribution-activity)
 
 </div>
 
