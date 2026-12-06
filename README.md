@@ -57,19 +57,7 @@ const prince = {
 ## `> tech --stack`
 
 <p align="center">
-  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python&amp;theme=dark&amp;titles=true" alt="React, Next.js, TypeScript, Python" /></a>
-</p>
-
-<p align="center">
-  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true" alt="Node.js, Tailwind CSS, PostgreSQL" /></a>
-</p>
-
-<p align="center">
-  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker&amp;theme=dark&amp;titles=true" alt="Supabase, Redis, Docker" /></a>
-</p>
-
-<p align="center">
-  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=git,github,linux&amp;theme=dark&amp;titles=true" alt="Git, GitHub, Linux" /></a>
+  <a href="https://princeji.com"><img width="100%" src="./assets/tech-stack-grid.svg" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase, Redis, Docker, Git, GitHub, Linux" /></a>
 </p>
 
 <p align="center">React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux</p>
