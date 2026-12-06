@@ -56,21 +56,15 @@ const prince = {
 
 ## `> tech --stack`
 
-<p align="center">
+[![React, Next.js, TypeScript, Python](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python&theme=dark&titles=true)](https://princeji.com)
 
-  <a href="https://princeji.com"><picture>
-    <source media="(min-width: 1200px)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python,nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true" />
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python,nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true&amp;perline=4" alt="React, Next.js, TypeScript, Python, Node.js, Tailwind CSS, PostgreSQL" />
-  </picture></a>
-</p>
+[![Node.js, Tailwind CSS, PostgreSQL](https://go-skill-icons.vercel.app/api/icons?i=nodejs,tailwind,postgres&theme=dark&titles=true)](https://princeji.com)
 
-<p align="center">
-  <a href="https://princeji.com"><picture>
-    <source media="(min-width: 1200px)" srcset="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker,git,github,linux&amp;theme=dark&amp;titles=true" />
-    <img src="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker,git,github,linux&amp;theme=dark&amp;titles=true&amp;perline=4" alt="Supabase, Redis, Docker, Git, GitHub, Linux" />
-  </picture></a>
+[![Supabase, Redis, Docker](https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker&theme=dark&titles=true)](https://princeji.com)
 
-</p>
+[![Git, GitHub, Linux](https://go-skill-icons.vercel.app/api/icons?i=git,github,linux&theme=dark&titles=true)](https://princeji.com)
+
+<sub>React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux</sub>
 
 <!-- ═══════════════════════════════════════════════ -->
 
