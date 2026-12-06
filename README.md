@@ -15,22 +15,34 @@
 
 </div>
 
-<a href="https://princeji.com">
-  <img align="right" src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="250" alt="Coding Animation" />
-</a>
-
 <!-- ═══════════════════════════════════════════════ -->
 
 ## `> whoami`
 
+<div align="center">
+  <a href="https://princeji.com"><img src="https://user-images.githubusercontent.com/73097560/115834477-dbab4500-a447-11eb-908a-139a6edaec5c.gif" width="220" alt="Coding Animation" /></a>
+</div>
+
 ```js
 const prince = {
   location: "India",
-  focus: ["Full-Stack Web Apps", "SaaS", "AI Automation"],
-  currentlyBuilding: ["Creator tools", "Web platforms", "Automation"],
-  stack: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
-  openTo: ["Remote Developer Roles", "Freelance", "Collaborations"],
-  funFact: "I automate things so hard that even my automation has automation",
+  focus: [
+    "Full-Stack Web Apps",
+    "SaaS", "AI Automation",
+  ],
+  currentlyBuilding: [
+    "Creator tools", "Web platforms",
+    "Automation",
+  ],
+  stack: [
+    "Next.js", "React", "TypeScript",
+    "Node.js", "PostgreSQL",
+  ],
+  openTo: [
+    "Remote Developer Roles",
+    "Freelance", "Collaborations",
+  ],
+  funFact: "I automate my automation",
 };
 ```
 
@@ -46,9 +58,17 @@ const prince = {
 
 <p align="center">
 
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python,nodejs,tailwind,postgres&theme=dark&titles=true)](https://princeji.com)
+  <a href="https://princeji.com"><picture>
+    <source media="(min-width: 1200px)" srcset="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python,nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python,nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true&amp;perline=4" alt="React, Next.js, TypeScript, Python, Node.js, Tailwind CSS, PostgreSQL" />
+  </picture></a>
+</p>
 
-[![My Skills](https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker,git,github,linux&theme=dark&titles=true)](https://princeji.com)
+<p align="center">
+  <a href="https://princeji.com"><picture>
+    <source media="(min-width: 1200px)" srcset="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker,git,github,linux&amp;theme=dark&amp;titles=true" />
+    <img src="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker,git,github,linux&amp;theme=dark&amp;titles=true&amp;perline=4" alt="Supabase, Redis, Docker, Git, GitHub, Linux" />
+  </picture></a>
 
 </p>
 
@@ -99,6 +119,8 @@ const prince = {
   <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" />
 </p>
 
+[Open full-size activity graph](https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true)
+
 </div>
 
 <!-- ═══════════════════════════════════════════════ -->
@@ -110,7 +132,7 @@ const prince = {
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/princeji100/princeji100/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/princeji100/princeji100/output/github-snake.svg" />
-  <img alt="github-snake" src="https://raw.githubusercontent.com/princeji100/princeji100/output/github-snake.svg" />
+  <img width="100%" alt="Animated GitHub contribution snake" src="https://raw.githubusercontent.com/princeji100/princeji100/output/github-snake.svg" />
 </picture>
 
 </div>
