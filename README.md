@@ -56,15 +56,23 @@ const prince = {
 
 ## `> tech --stack`
 
-[![React, Next.js, TypeScript, Python](https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python&theme=dark&titles=true)](https://princeji.com)
+<p align="center">
+  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,ts,python&amp;theme=dark&amp;titles=true" alt="React, Next.js, TypeScript, Python" /></a>
+</p>
 
-[![Node.js, Tailwind CSS, PostgreSQL](https://go-skill-icons.vercel.app/api/icons?i=nodejs,tailwind,postgres&theme=dark&titles=true)](https://princeji.com)
+<p align="center">
+  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,tailwind,postgres&amp;theme=dark&amp;titles=true" alt="Node.js, Tailwind CSS, PostgreSQL" /></a>
+</p>
 
-[![Supabase, Redis, Docker](https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker&theme=dark&titles=true)](https://princeji.com)
+<p align="center">
+  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=supabase,redis,docker&amp;theme=dark&amp;titles=true" alt="Supabase, Redis, Docker" /></a>
+</p>
 
-[![Git, GitHub, Linux](https://go-skill-icons.vercel.app/api/icons?i=git,github,linux&theme=dark&titles=true)](https://princeji.com)
+<p align="center">
+  <a href="https://princeji.com"><img width="280" src="https://go-skill-icons.vercel.app/api/icons?i=git,github,linux&amp;theme=dark&amp;titles=true" alt="Git, GitHub, Linux" /></a>
+</p>
 
-React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux
+<p align="center">React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux</p>
 
 <!-- ═══════════════════════════════════════════════ -->
 
@@ -109,9 +117,7 @@ React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQ
   <img width="100%" src="https://streak-stats.demolab.com/?user=princeji100&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
 </p>
 
-<p align="center">
-  <a href="https://github.com/princeji100#contribution-activity"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" /></a>
-</p>
+<p align="center"><a href="https://github.com/princeji100#contribution-activity"><img src="https://img.shields.io/badge/View_GitHub_Activity-181717?style=for-the-badge&amp;logo=github&amp;logoColor=white" alt="View GitHub contribution activity" /></a></p>
 
 [View contribution activity on GitHub](https://github.com/princeji100#contribution-activity)
 
