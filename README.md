@@ -2,7 +2,7 @@
 
 <!-- CUSTOM BANNER -->
 <a href="https://princeji.com">
-  <img src="./assets/banner-support.svg" width="100%" alt="PrinceJi.com — Full-Stack, SaaS, AI — support@princeji.com" />
+  <img src="./assets/banner-developer.svg" width="100%" alt="PrinceJi.com — Full-stack developer, Next.js, TypeScript, SaaS, AI Automation — support@princeji.com" />
 </a>
 
 <br/>
