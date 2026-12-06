@@ -91,8 +91,13 @@ const prince = {
      https://github.com/anuraghazra/github-readme-stats#deploy-on-your-own-vercel-instance
      then point the src at <your-instance>/api?username=princeji100 -->
 
-<img width="49%" src="https://streak-stats.demolab.com/?user=princeji100&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
-<img width="49%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" />
+<p align="center">
+  <img width="100%" src="https://streak-stats.demolab.com/?user=princeji100&theme=tokyonight&hide_border=true&border_radius=10" alt="GitHub Streak" />
+</p>
+
+<p align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=princeji100&theme=tokyo-night&hide_border=true&radius=10&area=true" alt="Activity Graph" />
+</p>
 
 </div>
 
