@@ -60,8 +60,6 @@ const prince = {
   <a href="https://princeji.com"><img width="100%" src="./assets/tech-stack-grid.svg" alt="React, Next.js, TypeScript, Tailwind CSS, Node.js, Python, PostgreSQL, Supabase, Redis, Docker, Git, GitHub, Linux" /></a>
 </p>
 
-<p align="center">React · Next.js · TypeScript · Python · Node.js · Tailwind CSS · PostgreSQL · Supabase · Redis · Docker · Git · GitHub · Linux</p>
-
 <!-- ═══════════════════════════════════════════════ -->
 
 ## `> ./featured`
