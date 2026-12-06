@@ -26,17 +26,18 @@
 ```js
 const prince = {
   location: "India",
-  focus: ["SaaS", "AI Automation", "Full-Stack Web Apps"],
-  currentlyBuilding: "AI-powered automation products",
-  stack: ["Next.js", "React", "TypeScript", "Node.js", "Python"],
-  openTo: ["Freelance", "Remote", "Interesting Projects"],
+  focus: ["Full-Stack Web Apps", "SaaS", "AI Automation"],
+  currentlyBuilding: ["Creator tools", "Web platforms", "Automation"],
+  stack: ["Next.js", "React", "TypeScript", "Node.js", "PostgreSQL"],
+  openTo: ["Remote Developer Roles", "Freelance", "Collaborations"],
   funFact: "I automate things so hard that even my automation has automation",
 };
 ```
 
-- 🔭 &nbsp;Building a **SaaS product** with async task pipelines, AI integrations, and payment workflows
-- 🎬 &nbsp;Into **AI-powered automation** — video gen, TTS, image processing, all stitched with FFmpeg
-- ⚡ &nbsp;I like writing systems that run **without me babysitting them**
+- 🔭 &nbsp;Building **full-stack web products** — from polished interfaces to authentication, APIs and databases.
+- 🚀 &nbsp;Working on **Prince Links**, a creator-focused link-in-bio platform.
+- 🎬 &nbsp;Exploring **AI-powered automation** — video generation, TTS, image processing and FFmpeg workflows.
+- ⚡ &nbsp;I care about **thoughtful UI, accessible experiences, and reliable systems** that run without me babysitting them.
 - 🌐 &nbsp;Portfolio → [**princeji.com**](https://princeji.com)
 
 <!-- ═══════════════════════════════════════════════ -->
@@ -54,6 +55,16 @@ const prince = {
 <!-- ═══════════════════════════════════════════════ -->
 
 ## `> ./featured`
+
+🔗 **[Prince Links](https://links.princeji.com)** — Creator-focused link-in-bio platform  
+→ Customizable profiles, themes, QR codes and link analytics.  
+→ Next.js + TypeScript + MongoDB  
+→ [Visit Prince Links](https://links.princeji.com)
+
+💻 **[Prince Ji](https://princeji.com)** — My personal developer portfolio  
+→ A home for my projects, experiments and developer journey.  
+→ Next.js + React + TypeScript  
+→ [Explore portfolio](https://princeji.com)
 
 🚀 **GhostCreator** — AI-powered YouTube Shorts automation platform  
 → Generates scripts, voiceovers, visuals and publishes videos automatically.  
@@ -106,7 +117,7 @@ const prince = {
 <!-- Trophy row removed: github-profile-trophy.vercel.app returns 402 (Vercel plan quota
      exceeded on the shared instance). Self-host to restore. -->
 
-**Open to collabs — if you're building something interesting, let's talk.**
+**Open to remote developer roles, freelance projects and collaborations — let's build something worth using.**
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" />
 
